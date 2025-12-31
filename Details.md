@@ -1,0 +1,1 @@
+this file include what type of game it is
